@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body{
+  display: flex;
+  flex-direction: row;
+  min-height: 100vh;
+  margin: 0;
+  overflow: hidden; 
+}
+#header{
+    min-height: 100vh;
+    width: 230px;   
+    background-color: #D8CFC4;
+    border-right: 1px solid black;
+    align-self: flex-start;
+    position: sticky;
+}
+#contHeader{
+    height: 70px;
+    border-bottom: 1px solid black;
+    display: flex;
+    flex-direction: row;      
+    align-items: center;      
+    gap: 8px;
+    padding: 12px;
+    overflow: hidden;
+}
+#contLogo{
+    height: 70px;
+    width: 70px;
+    flex-shrink: 0;
+}
+#contLogo img{
+    width: 100%;
+    height: 100%;
+}
+#contTexto{
+    font-size: 18px;
+    font-weight: 200;
+    font-family: 'Libre Baskerville', serif;
+}
+nav{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+#lista{
+    list-style: none;
+}
+#lista:hover{
+    cursor: pointer;
+
+}
+.item{
+    margin-bottom: 10px;
+}
+.enlace{
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-family: 'Libre Baskerville', serif;
+}
+#busquedaMaquetada{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    gap: 8px;
+    padding: 12px;
+    overflow: hidden;
+    width: 190px;
+    margin: auto;
+}
+#busquedaMaquetada:hover{
+    cursor: pointer;
+}
+#busqueda img {
+    width: 18px;
+    height: 18px;
+}
+#busquedaMaquetada p{
+    font-size: 18px;
+    color: grey;
+}
+#filtros{
+    margin-left: 20px;
+}
+.filtro {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+.cuadrado {
+    width: 14px;
+    height: 14px;
+    border: 1px solid black;
+    border-radius: 3px;
+}
+.cuadrado:hover{
+    cursor: pointer;
+}
+#contLibros{
+    flex: 1;
+    height: calc(100vh - 70px);
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+    overflow-y: auto;
+}
+.card{
+    width: 20%;
+    height: 500px;
+    border: 1px solid black;
+    img{
+        height: 60%;
+        width: 100%;
+    }
+    img:hover{
+        cursor: pointer;
+    }
+    border-radius: 20px;
+    overflow: hidden;
+}
+.genero{
+    width: auto;
+    display: flex;
+    p{
+        width: auto;
+        border: 1px solid black;
+        justify-content: center;
+        margin-left: 20px;
+        margin-top: 20px;
+        border-radius: 20px;
+        font-size: 15px;
+        padding: 4px;
+        font-family: 'EB Garamond', serif;
+    }
+}
+.infoLibro{
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    p{
+        font-size: 18px;
+        font-family: 'EB Garamond', serif;
+    }
+    h2{
+        font-size: 23px;
+        font-family: 'Libre Baskerville', serif;
+    }
+}
